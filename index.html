@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Viswanath Reddy Mallela - Android Developer building production apps with 10.5M+ downloads. Kotlin, Firebase, AWS, Gemini AI." />
+<title>Viswanath Reddy · Android Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Animated background -->
+<div class="bg-mesh">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  <div class="grid-overlay"></div>
+</div>
+
+<!-- Cursor glow -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- Navigation -->
+<nav class="nav" id="nav">
+  <a href="#hero" class="nav-logo">VR<span>.</span></a>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="assets/Viswanath_Reddy_Resume.pdf" download>Resume</a></li>
+    <li><a href="#contact" class="nav-cta">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- Hero -->
+<header class="hero" id="hero">
+  <div class="hero-grid">
+    <div class="hero-inner">
+      <p class="hero-greeting reveal">Hello, I'm</p>
+      <h1 class="hero-name reveal">
+        <span class="gradient-text">Viswanath Reddy</span>
+      </h1>
+      <h2 class="hero-role reveal">
+        <span id="typed"></span><span class="cursor-blink">|</span>
+      </h2>
+      <p class="hero-tagline reveal">
+        I build production-grade Android apps that reach millions. From real-time
+        multiplayer games to AI-powered photo editors, I turn ideas into polished,
+        scalable products on the Play Store.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="assets/Viswanath_Reddy_Resume.pdf" class="btn btn-ghost" download>
+          <span class="btn-icon">↓</span> Download Resume
+        </a>
+      </div>
+      <div class="hero-socials reveal">
+        <a href="https://github.com/ViswaReddy2" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+        <a href="https://linkedin.com/in/viswanathreddymallela" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+        <a href="mailto:mallelaviswanath11@gmail.com" aria-label="Email">Email</a>
+      </div>
+    </div>
+    <div class="hero-photo reveal">
+      <div class="hero-photo-ring"></div>
+      <img src="assets/hero-photo.jpg" alt="Viswanath Reddy Mallela" />
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</header>
+
+<!-- Stats -->
+<section class="stats">
+  <div class="stat reveal">
+    <span class="stat-num" data-target="10.5" data-suffix="M+">0</span>
+    <span class="stat-label">App Downloads</span>
+  </div>
+  <div class="stat reveal">
+    <span class="stat-num" data-target="3" data-suffix="+">0</span>
+    <span class="stat-label">Years Experience</span>
+  </div>
+  <div class="stat reveal">
+    <span class="stat-num" data-target="6" data-suffix="+">0</span>
+    <span class="stat-label">Apps Shipped</span>
+  </div>
+  <div class="stat reveal">
+    <span class="stat-num" data-target="4.5" data-suffix="★">0</span>
+    <span class="stat-label">Top App Rating</span>
+  </div>
+</section>
+
+<!-- About -->
+<section class="section" id="about">
+  <div class="section-head reveal">
+    <span class="section-tag">01 — About</span>
+    <h2 class="section-title">Crafting mobile experiences<br />people love to use</h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>
+        I'm an <strong>Android Developer</strong> with 3+ years of experience building
+        consumer-facing apps in Kotlin and Java, with a combined Play Store reach of
+        <strong>over 10.5 million downloads</strong>.
+      </p>
+      <p>
+        I've delivered end-to-end features across video streaming, AI photo editing, and
+        real-time multiplayer platforms — including a self-published Play Store game built
+        on Firebase, AWS Lambda, and Google Gemini AI. I care deeply about clean
+        architecture, smooth UI/UX, and shipping products that actually move the needle on
+        engagement and retention.
+      </p>
+      <ul class="about-points">
+        <li>Clean MVVM architecture &amp; modern Jetpack stack</li>
+        <li>Real-time systems with Firebase &amp; AWS Lambda</li>
+        <li>AI integration with Google Gemini</li>
+        <li>Monetization &amp; growth-focused engineering</li>
+      </ul>
+    </div>
+    <div class="about-card reveal">
+      <div class="about-card-inner">
+        <div class="about-avatar">VR</div>
+        <h3>Viswanath Reddy Mallela</h3>
+        <p class="about-card-role">Android Developer</p>
+        <div class="about-meta">
+          <span>📍 Hyderabad, India</span>
+          <span>💼 Open to opportunities</span>
+          <span>🌐 English · Hindi · Telugu</span>
+        </div>
+        <a href="#contact" class="btn btn-primary btn-block">Let's talk</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Beyond the Code -->
+<section class="section" id="personality">
+  <div class="section-head reveal">
+    <span class="section-tag">02 — Who I Am</span>
+    <h2 class="section-title">Beyond the code</h2>
+  </div>
+  <blockquote class="big-quote reveal">
+    "I don't just follow paths, <span class="gradient-text">I build them.</span>"
+  </blockquote>
+  <figure class="profile-card-wrap reveal">
+    <img src="assets/profile-card.jpeg"
+         alt="Viswanath Reddy — Career and Personality Profile"
+         loading="lazy"
+         onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+    <div class="profile-card-placeholder">
+      Save your profile infographic as<br /><code>assets/profile-card.png</code><br />and it will appear here.
+    </div>
+  </figure>
+  <div class="mindset reveal">
+    <h3 class="mindset-title">Core Mindset</h3>
+    <div class="mindset-row">
+      <div class="mindset-item"><span>🧠</span>Logical Thinking</div>
+      <div class="mindset-item"><span>💪</span>Strong Work Ethic</div>
+      <div class="mindset-item"><span>📖</span>Adaptive Learner</div>
+      <div class="mindset-item"><span>😊</span>Positive Attitude</div>
+      <div class="mindset-item"><span>👥</span>Team-First Mentality</div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section class="section" id="skills">
+  <div class="section-head reveal">
+    <span class="section-tag">03 — Skills</span>
+    <h2 class="section-title">My technical toolkit</h2>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-card reveal">
+      <h3>Languages</h3>
+      <div class="chips">
+        <span>Kotlin</span><span>Java</span><span>JavaScript</span><span>Node.js</span>
+      </div>
+    </div>
+    <div class="skill-card reveal">
+      <h3>Android</h3>
+      <div class="chips">
+        <span>Jetpack</span><span>Coroutines</span><span>Media3 ExoPlayer</span><span>Glide</span><span>Material Design 3</span>
+      </div>
+    </div>
+    <div class="skill-card reveal">
+      <h3>Architecture</h3>
+      <div class="chips">
+        <span>MVVM</span><span>Repository Pattern</span><span>StateFlow</span><span>Single-Activity</span>
+      </div>
+    </div>
+    <div class="skill-card reveal">
+      <h3>Backend &amp; Cloud</h3>
+      <div class="chips">
+        <span>Firebase</span><span>AWS Lambda</span><span>REST APIs</span><span>Retrofit</span><span>OkHttp</span>
+      </div>
+    </div>
+    <div class="skill-card reveal">
+      <h3>AI &amp; Monetization</h3>
+      <div class="chips">
+        <span>Google Gemini AI</span><span>On-device ML</span><span>AdMob</span><span>In-App Purchases</span>
+      </div>
+    </div>
+    <div class="skill-card reveal">
+      <h3>Tools</h3>
+      <div class="chips">
+        <span>Android Studio</span><span>Git</span><span>GitHub</span><span>Gradle</span><span>Play Console</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Experience -->
+<section class="section" id="experience">
+  <div class="section-head reveal">
+    <span class="section-tag">04 — Experience</span>
+    <h2 class="section-title">Where I've made an impact</h2>
+  </div>
+  <div class="timeline">
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="timeline-head">
+          <h3>Android Developer</h3>
+          <span class="timeline-date">2024 — Present</span>
+        </div>
+        <p class="timeline-company">Toqqer Systems Pvt. Ltd.</p>
+        <p class="timeline-sub">Toqqer App · Video Streaming Platform</p>
+        <ul>
+          <li>Built core video playback with Media3 ExoPlayer supporting DRM-protected and standard content across 20+ device types.</li>
+          <li>Designed a Reels-style vertical video feed optimized for 60 FPS scrolling.</li>
+          <li>Engineered an offline-first caching layer with Room and Glide, cutting reload times ~40%.</li>
+          <li>Integrated AdMob and instrumented Firebase Crashlytics &amp; Analytics.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="timeline-item reveal">
+      <div class="timeline-dot"></div>
+      <div class="timeline-content">
+        <div class="timeline-head">
+          <h3>Android Developer</h3>
+          <span class="timeline-date">2022 — 2024</span>
+        </div>
+        <p class="timeline-company">Flying Caps Technologies</p>
+        <p class="timeline-sub">PicShiner, Fotomelon, FotoTweak &amp; Wallpaper Apps</p>
+        <ul>
+          <li>Contributed to photo editing apps with a combined reach of <strong>10M+ downloads</strong> and 31.9K reviews.</li>
+          <li>Co-built FotoTweak, an AI photo editor scaling to <strong>500K+ installs</strong> at 4.5★.</li>
+          <li>Deployed on-device ML models for real-time editing on mid-range devices.</li>
+          <li>Led end-to-end development of a wallpaper &amp; ringtones app as sole developer.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section class="section" id="projects">
+  <div class="section-head reveal">
+    <span class="section-tag">05 — Projects</span>
+    <h2 class="section-title">Featured work</h2>
+  </div>
+  <div class="projects-grid">
+
+    <article class="project-card tilt reveal">
+      <div class="project-glow"></div>
+      <div class="project-body">
+        <span class="project-badge">Published · Play Store</span>
+        <h3>Sudoku Multiplayer</h3>
+        <p>
+          A production-grade real-time multiplayer Sudoku game with AI bot opponents,
+          300+ levels, and a server-validated coin economy.
+        </p>
+        <div class="project-tech">
+          <span>Kotlin</span><span>Firebase</span><span>AWS Lambda</span><span>Gemini AI</span><span>MVVM</span>
+        </div>
+        <div class="project-links">
+          <a href="https://play.google.com/store/apps/details?id=com.zombie_sudio.sudoku" target="_blank" rel="noopener">Play Store →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card tilt reveal">
+      <div class="project-glow"></div>
+      <div class="project-body">
+        <span class="project-badge">10M+ Downloads</span>
+        <h3>PicShiner</h3>
+        <p>
+          A photo editing app with dynamic filters and asset delivery, serving over
+          10 million users with offline support and a 3.6★ rating.
+        </p>
+        <div class="project-tech">
+          <span>Java</span><span>Retrofit</span><span>Firebase</span><span>AdMob</span>
+        </div>
+        <div class="project-links">
+          <a href="https://play.google.com/store/apps/details?id=com.adoreapps.photo.editor" target="_blank" rel="noopener">Play Store →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card tilt reveal">
+      <div class="project-glow"></div>
+      <div class="project-body">
+        <span class="project-badge">500K+ · AI Powered</span>
+        <h3>FotoTweak</h3>
+        <p>
+          An AI photo editor with face swap, image enhancement, and background removal
+          powered by on-device ML models. 4.5★ from 13.3K reviews.
+        </p>
+        <div class="project-tech">
+          <span>Java</span><span>On-device ML</span><span>OpenCV</span>
+        </div>
+        <div class="project-links">
+          <a href="https://play.google.com/store/apps/details?id=com.fototweak.ai.photo.enhancer.pixelup.photoeditor" target="_blank" rel="noopener">Play Store →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card tilt reveal">
+      <div class="project-glow"></div>
+      <div class="project-body">
+        <span class="project-badge">Streaming</span>
+        <h3>Toqqer App</h3>
+        <p>
+          A video streaming platform with a Reels-style feed, DRM-protected playback,
+          and an offline-first caching layer for smooth performance.
+        </p>
+        <div class="project-tech">
+          <span>Kotlin</span><span>Media3 ExoPlayer</span><span>Firebase</span><span>Room</span>
+        </div>
+        <div class="project-links">
+          <a href="https://toqqer.com/" target="_blank" rel="noopener">Visit Website →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card tilt reveal">
+      <div class="project-glow"></div>
+      <div class="project-body">
+        <span class="project-badge">E-Commerce · Web</span>
+        <h3>Kasumi Store</h3>
+        <p>
+          An instant game top-up platform delivering in-game currency for titles like
+          Mobile Legends, Genshin Impact, and PUBG Mobile in under 30 seconds, with
+          secure UPI, card, and wallet payments.
+        </p>
+        <div class="project-tech">
+          <span>Web</span><span>E-Commerce</span><span>Payment Gateway</span><span>UPI</span>
+        </div>
+        <div class="project-links">
+          <a href="https://kasumistore.in/" target="_blank" rel="noopener">Visit Website →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project-card tilt reveal">
+      <div class="project-glow"></div>
+      <div class="project-body">
+        <span class="project-badge">Autonomous AI Agent</span>
+        <h3>Knowva — AI Co-Worker</h3>
+        <p>
+          A desktop AI co-worker that automates real workflows end-to-end: applying to jobs
+          across LinkedIn, Naukri &amp; Indeed via browser automation, analyzing markets with
+          live trading signals, and capturing knowledge from the web. Runs on a hybrid LLM
+          brain (Groq + local Ollama) with persistent memory, voice control, and a Flask API.
+        </p>
+        <div class="project-tech">
+          <span>Python</span><span>Groq LLM</span><span>Ollama</span><span>Selenium</span><span>PyQt6</span><span>Flask</span><span>pandas</span>
+        </div>
+        <div class="project-links">
+          <a href="http://75.119.146.216:8080/" target="_blank" rel="noopener">View Project →</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="section contact" id="contact">
+  <div class="contact-inner reveal">
+    <span class="section-tag">06 — Contact</span>
+    <h2 class="section-title">Let's build something great</h2>
+    <p class="contact-text">
+      I'm open to Android Developer roles, freelance projects, and collaborations.
+      Drop me a message and I'll get back to you.
+    </p>
+    <a href="mailto:mallelaviswanath11@gmail.com" class="contact-email">mallelaviswanath11@gmail.com</a>
+    <div class="contact-socials">
+      <a href="https://github.com/ViswaReddy2" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://linkedin.com/in/viswanathreddymallela" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="tel:+916304749558">+91 63047 49558</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p class="footer-tagline">Developer by Profession &nbsp;·&nbsp; Leader by Choice &nbsp;·&nbsp; Builder by Passion</p>
+  <p>Designed &amp; built by Viswanath Reddy Mallela · © <span id="year"></span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
